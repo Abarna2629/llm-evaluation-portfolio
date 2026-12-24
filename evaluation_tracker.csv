@@ -1,0 +1,5 @@
+﻿Sample ID,Scenario,Evaluation dimension,Score,Original prompt recovered?,Full response recovered?,Evidence checked?,Status
+01,Work-from-home setup,Completeness,10/10; later calibration 8/10,No,No,No,Draft summary; verify
+06,Email automation,Completeness; instruction following,5/10,No,No,No,Draft summary; verify
+07,RAG explanation,Completeness,6–7/10; calibration 6/10,No,No,No,Draft summary; verify
+08,Ooty travel budget,Completeness; instruction following,4–5/10,No,No,No,Draft summary; verify
