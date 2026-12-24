@@ -1,6 +1,6 @@
 # LLM Evaluation Portfolio
 
-**Evaluator:** [Your Name]  
+**Evaluator:** [Abarna]  
 **Method:** Independent manual evaluation  
 **Focus:** Completeness, instruction following, factual accuracy and grounding  
 **Status:** Working draft — examples must be checked against original prompts and model responses before being presented as final evaluation evidence.
